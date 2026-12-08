@@ -40,9 +40,13 @@ try:
     col3.metric("Gender Rate Gap", f"{gender_gap:.1f}", help="Absolute difference between female and male marriage rates across the 2019–2024 window", border=True)
     col4.metric("Total Marriages", f"{total_abs_2024:,}", help="Total annual marriages recorded in the latest period (2019–2024 series)", border=True)
     
-    # Raw Data Preview
-    st.subheader("Raw Data Preview")
-    st.dataframe(state_marr[['state', 'year', 'sex', 'rate', 'abs']])
+    # Raw Data Preview (Hidden inside an expander)
+    with st.expander(f"📂 View Raw Data ({selected_state})"):
+        st.dataframe(
+            state_marr[['state', 'year', 'sex', 'rate', 'abs']],
+            use_container_width=True,
+            hide_index=True
+        )
 
     # Gender Disaggregated Grouped Line Chart
     st.subheader(f"Gender-Disaggregated Marriage Rate Trends in {selected_state}")
