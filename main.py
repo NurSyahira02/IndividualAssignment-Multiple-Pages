@@ -4,7 +4,8 @@ import plotly.express as px
 
 # Page Setup
 st.set_page_config(
-    page_title="Household Income Analysis",
+    page_title="Household Income Analysis | OpenDOSM",
+    page_icon="📊",
     layout="wide"
 )
 
