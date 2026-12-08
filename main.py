@@ -37,7 +37,7 @@ try:
     col4.metric("Mean-Median Gap", f"RM {gap_2024:,}", help="Income distribution disparity gap between mean and median income over the 2019–2024 window", border=True)
 
     # Raw Data Preview (Hidden inside an expander)
-    with st.expander(f"📂 View Raw Data ({selected_state}, 2019–2024)"):
+    with st.expander(f"📂 View Raw Data ({selected_state})"):
         st.dataframe(state_inc[['state', 'year', 'income_mean', 'income_median']], use_container_width=True, hide_index=True)
 
     # Grouped Bar Chart Visualization
