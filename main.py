@@ -36,10 +36,9 @@ try:
     col3.metric("5-Year Growth", f"{mean_growth:.1f}%", help="Percentage growth in mean income over the 5-year period (2019 to 2024)", border=True)
     col4.metric("Mean-Median Gap", f"RM {gap_2024:,}", help="Income distribution disparity gap between mean and median income over the 2019–2024 window", border=True)
 
-    # Raw Data Preview
     # Raw Data Preview (Hidden inside an expander)
     with st.expander(f"📂 View Raw Data ({selected_state}, 2019–2024)"):
-    st.dataframe(state_inc[['state', 'year', 'income_mean', 'income_median']], use_container_width=True, hide_index=True)
+        st.dataframe(state_inc[['state', 'year', 'income_mean', 'income_median']], use_container_width=True, hide_index=True)
 
     # Grouped Bar Chart Visualization
     st.subheader(f"Mean vs. Median Income Comparison for {selected_state}")
