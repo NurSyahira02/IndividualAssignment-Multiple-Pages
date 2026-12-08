@@ -9,8 +9,6 @@ st.set_page_config(
     layout="wide"
 )
 
-st.header("Household Income Growth & Disparity Analysis 📊", divider="gray")
-
 # Load Dataset
 try:
     df_income = pd.read_csv('hh_income_state_CLEANED.csv')
