@@ -42,9 +42,13 @@ try:
     col3.metric("Electricity Access", f"{avg_electricity:.1f}%", help="Average district electricity access rate across the 2019–2024 evaluation period", border=True)
     col4.metric("Total Districts", f"{total_districts}", help="Total number of administrative districts analyzed across 2019–2024", border=True)
 
-    # Raw Data Preview
-    st.subheader("Raw Data Preview")
-    st.dataframe(state_amen[['year', 'district', 'piped_water', 'sanitation', 'electricity']])
+    # Raw Data Preview (Hidden inside an expander)
+    with st.expander(f"📂 View Raw Data ({selected_state}, 2019–2024)"):
+        st.dataframe(
+            state_amen[['year', 'district', 'piped_water', 'sanitation', 'electricity']],
+            use_container_width=True,
+            hide_index=True
+        )
 
     # Multi-District Heatmap
     st.subheader(f"Multi-District Infrastructure Access Heatmap ({selected_state})")
