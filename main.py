@@ -39,7 +39,7 @@ try:
     # Raw Data Preview
     # Raw Data Preview (Hidden inside an expander)
      with st.expander(f"📂 View Raw Data ({selected_state}, 2019–2024)"):
-    st.dataframe(state_inc[['state', 'year', 'income_mean', 'income_median']], use_container_width=True, hide_index=True)
+     st.dataframe(state_inc[['state', 'year', 'income_mean', 'income_median']], use_container_width=True, hide_index=True)
 
     # Grouped Bar Chart Visualization
     st.subheader(f"Mean vs. Median Income Comparison for {selected_state}")
