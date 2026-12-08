@@ -4,10 +4,11 @@ import plotly.express as px
 
 # Page Setup
 st.set_page_config(
-    page_title="Household Income Analysis | OpenDOSM",
-    page_icon="📊",
-    layout="wide"
+page_title="Household Income Analysis",
+layout="wide"
 )
+
+st.header("Household Income Growth & Disparity Analysis 📊", divider="gray")
 
 # Load Dataset
 try:
