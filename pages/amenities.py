@@ -43,7 +43,7 @@ try:
     col4.metric("Total Districts", f"{total_districts}", help="Total number of administrative districts analyzed across 2019–2024", border=True)
 
     # Raw Data Preview (Hidden inside an expander)
-    with st.expander(f"📂 View Raw Data ({selected_state}, 2019–2024)"):
+    with st.expander(f"📂 View Raw Data ({selected_state})"):
         st.dataframe(
             state_amen[['year', 'district', 'piped_water', 'sanitation', 'electricity']],
             use_container_width=True,
